@@ -30,7 +30,7 @@ dynamic = [
 dependencies = [
   "requests~=2.34.0",
   "singer-sdk~=0.55.0a1",
-  "stamina~=26.1.0",
+  "stamina~=26.2.0",
 ]
 [[project.maintainers]]
 name = "Edgar Ramírez-Mondragón"
