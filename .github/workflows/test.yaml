@@ -8,14 +8,16 @@ on:
     - tests/**
     - pyproject.toml
     - uv.lock
-    - .github/workflows/test.yml
+    - .github/workflows/test.yaml
+    - .python-version
   pull_request:
     paths:
     - tap_bitso/**
     - tests/**
     - pyproject.toml
     - uv.lock
-    - .github/workflows/test.yml
+    - .github/workflows/test.yaml
+    - .python-version
   schedule:
   - cron: "0 10 * * *"
   workflow_dispatch:
