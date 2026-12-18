@@ -35,7 +35,7 @@ class BitsoStream(RESTStream[str]):
         Returns:
             Base URL for all API requests.
         """
-        return self.config["base_url"]  # type: ignore[no-any-return]
+        return self.config["base_url"]  # mypy: ignore[no-any-return]
 
     @override
     def get_url_params(

@@ -56,8 +56,8 @@ testing = [
   "singer-sdk[testing]",
 ]
 typing = [
-  "mypy>=2.1",
-  "ty>=0.0.42",
+  "mypy>=2.5",
+  "ty>=1.5",
 ]
 
 [tool.hatch]
@@ -70,7 +70,7 @@ prerelease = "allow"
 preview = true
 
 [tool.ruff]
-required-version = ">=0.17"
+required-version = ">=0.17.8"
 line-length = 88
 [tool.ruff.lint]
 select = [
